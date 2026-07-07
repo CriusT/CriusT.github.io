@@ -142,7 +142,7 @@ def render_body(body_lines, first_lineno):
     def flush_list():
         nonlocal items, in_list
         if in_list:
-            cls = ' class="pubs"' if section == "publications" else ""
+            cls = ' class="pubs"' if section in ("publications", "open-source") else ""
             lis = "\n".join(f"<li>{join_group(item)}</li>" for item in items)
             out.append(f"<ul{cls}>\n{lis}\n</ul>")
             items = []

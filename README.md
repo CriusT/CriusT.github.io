@@ -36,9 +36,9 @@ markdown body:
 - **Body**: `##`/`###` headings, `- ` bullet lists, paragraphs,
   `[text](url)`, `**bold**`, `*italic*`. End a line with two spaces for a
   line break inside a paragraph or list item.
-- The list under `## Publications` is styled specially: bold title line,
-  author line, then `*VENUE YEAR*` rendered as a pill, each separated by
-  two-space line breaks.
+- The lists under `## Publications` and `## Open Source` are rendered
+  without bullets. Publication entries: bold title line, author line, then
+  `*VENUE YEAR*` rendered as a pill, each separated by two-space line breaks.
 - Raw HTML is rejected — the build fails loudly with a line number rather
   than guessing.
 
