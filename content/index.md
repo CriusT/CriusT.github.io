@@ -17,6 +17,8 @@ My research interests span diverse areas within computer systems. I am currently
 
 ## Open Source
 
+- **Weaver** — an agentic finetuning API: fine-tune LLMs with integrated agent-framework and RL support, without managing the distributed training infrastructure.  
+  [Code](https://github.com/nex-agi/weaver) / [Homepage](https://weaver.nex-agi.cn/) / [Doc](https://weaver-docs.nex-agi.cn/)
 - **NexRL** — an ultra-loosely-coupled LLM post-training framework for reinforcement learning at scale.  
   [Code](https://github.com/nex-agi/NexRL) / [Blog](https://dawning-road.github.io/blog/nexrl)
 - **Nex-N1** — agentic models trained via a unified ecosystem for large-scale environment construction.  
