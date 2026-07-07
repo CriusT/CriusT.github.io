@@ -15,6 +15,15 @@ I am a computer systems researcher. I am currently working at a stealth startup 
 
 My research interests span diverse areas within computer systems. I am currently focusing on efficient, scalable and reliable infrastructure for the full lifecycle of AI agents. My Ph.D. research specialized in memory-centric architecture design, exploring innovative approaches such as near-data processing, memory pooling, and memory disaggregation to optimize system performance and energy efficiency.
 
+## Open Source
+
+- **NexRL** — an ultra-loosely-coupled LLM post-training framework for reinforcement learning at scale.  
+  [Code](https://github.com/nex-agi/NexRL) / [Blog](https://dawning-road.github.io/blog/nexrl)
+- **Nex-N1** — agentic models trained via a unified ecosystem for large-scale environment construction.  
+  [Model](https://huggingface.co/nex-agi/DeepSeek-V3.1-Nex-N1) / [Paper](https://huggingface.co/papers/2512.04987)
+- **Nex-N2** — an agentic model built for real-world productivity: coding, tool use, and complex task execution.  
+  [Model](https://huggingface.co/nex-agi/Nex-N2-Pro)
+
 ## Publications
 
 - **PlexRL: Cluster-Level Orchestration of Serviceized LLM Execution for RLVR**  
@@ -60,22 +69,6 @@ My research interests span diverse areas within computer systems. I am currently
   Bohan Zhao, Xiang Li, **Boyu Tian**, Zhiyu Mei, Wenfei Wu  
   *KDD 2021* [PDF](https://dl.acm.org/doi/pdf/10.1145/3447548.3467353)
 
-## Open Source
-
-- **NexRL** — an ultra-loosely-coupled LLM post-training framework for reinforcement learning at scale.  
-  [Code](https://github.com/nex-agi/NexRL) / [Blog](https://dawning-road.github.io/blog/nexrl)
-- **Nex-N1** — agentic models trained via a unified ecosystem for large-scale environment construction.  
-  [Model](https://huggingface.co/nex-agi/DeepSeek-V3.1-Nex-N1) / [Paper](https://huggingface.co/papers/2512.04987)
-- **Nex-N2** — an agentic model built for real-world productivity: coding, tool use, and complex task execution.  
-  [Model](https://huggingface.co/nex-agi/Nex-N2-Pro)
-
-## Education
-
-- **Tsinghua University** · *Sep 2020 – Jun 2025*  
-  Ph.D. in [IIIS](https://iiis.tsinghua.edu.cn/en/), advised by [Prof. Mingyu Gao](https://people.iiis.tsinghua.edu.cn/~gaomy/).
-- **Shanghai Jiao Tong University** · *Sep 2016 – Jun 2020*  
-  B.Eng. in Computer Science at [ACM Honors Class](https://acm.sjtu.edu.cn/home), [Zhiyuan College](https://zhiyuan.sjtu.edu.cn/), advised by [Prof. Chao Li](https://www.cs.sjtu.edu.cn/~lichao/).
-
 ## Experiences
 
 - **Zhipu AI** · *Mar 2024 – Aug 2024*  
@@ -87,10 +80,12 @@ My research interests span diverse areas within computer systems. I am currently
 - **Duke University** · *Jul 2019 – Sep 2019*  
   Research intern, working with [Prof. Yiran Chen](https://ece.duke.edu/faculty/yiran-chen).
 
-## Teaching
+## Education
 
-- **Teaching Assistant** — 20470084 Computer Architecture, Spring 2021 and Spring 2022.
-- **Teaching Assistant** — C++ Programming (A), Fall 2017.
+- **Tsinghua University** · *Sep 2020 – Jun 2025*  
+  Ph.D. in [IIIS](https://iiis.tsinghua.edu.cn/en/), advised by [Prof. Mingyu Gao](https://people.iiis.tsinghua.edu.cn/~gaomy/).
+- **Shanghai Jiao Tong University** · *Sep 2016 – Jun 2020*  
+  B.Eng. in Computer Science at [ACM Honors Class](https://acm.sjtu.edu.cn/home), [Zhiyuan College](https://zhiyuan.sjtu.edu.cn/), advised by [Prof. Chao Li](https://www.cs.sjtu.edu.cn/~lichao/).
 
 ## Miscellaneous
 
