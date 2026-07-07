@@ -3,7 +3,7 @@ name: Boyu Tian (田博宇)
 description: Computer systems researcher working on LLM infrastructure. Ph.D. from IIIS, Tsinghua University.
 photo: images/boyu.jpeg
 photo_alt: Portrait of Boyu Tian
-email: tby20@mails.tsinghua.edu.cn
+email: by.tian@outlook.com
 link: Google Scholar | https://scholar.google.com/citations?user=nI8cqYYAAAAJ
 link: GitHub | https://github.com/CriusT/
 link: ORCID | https://orcid.org/0000-0001-9482-1026
