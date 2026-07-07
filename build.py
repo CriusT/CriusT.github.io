@@ -203,26 +203,26 @@ PAGE = string.Template("""\
   :root {
     color-scheme: light dark;
     --bg: #ffffff;
-    --text: #1d1c21;
-    --muted: #6f6b78;
-    --accent: #5c2d91;
-    --underline: rgba(92, 45, 145, 0.3);
-    --tag-bg: #f1ebf9;
-    --tag-fg: #4a2578;
-    --hairline: #e9e5f0;
+    --text: #1c1e24;
+    --muted: #6b7280;
+    --accent: #2a4c89;
+    --underline: rgba(42, 76, 137, 0.3);
+    --tag-bg: #eaeff7;
+    --tag-fg: #223e6e;
+    --hairline: #e3e8f0;
     --serif: Charter, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "Noto Serif CJK SC", serif;
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #14121a;
-      --text: #e7e4ee;
-      --muted: #9a95a6;
-      --accent: #c9b1ec;
-      --underline: rgba(201, 177, 236, 0.35);
-      --tag-bg: #2a2340;
-      --tag-fg: #d3c5ee;
-      --hairline: #2d2839;
+      --bg: #10141b;
+      --text: #e4e7ec;
+      --muted: #939eae;
+      --accent: #9dbdf0;
+      --underline: rgba(157, 189, 240, 0.35);
+      --tag-bg: #1e2a3f;
+      --tag-fg: #c3d4ee;
+      --hairline: #252e3c;
     }
   }
   * { box-sizing: border-box; }
