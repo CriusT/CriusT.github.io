@@ -10,22 +10,26 @@
   :root {
     color-scheme: light dark;
     --bg: #ffffff;
-    --text: #1c1e21;
-    --muted: #6b7280;
-    --link: #0b57d0;
-    --tag-bg: #eef1f4;
-    --tag-fg: #3b4252;
-    --hairline: #e5e7eb;
+    --text: #1d1c21;
+    --muted: #6f6b78;
+    --accent: #5c2d91;
+    --underline: rgba(92, 45, 145, 0.3);
+    --tag-bg: #f1ebf9;
+    --tag-fg: #4a2578;
+    --hairline: #e9e5f0;
+    --serif: Charter, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "Noto Serif CJK SC", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #111417;
-      --text: #e4e6e9;
-      --muted: #9aa0a6;
-      --link: #8ab4f8;
-      --tag-bg: #22262b;
-      --tag-fg: #c3c9d1;
-      --hairline: #2a2e33;
+      --bg: #14121a;
+      --text: #e7e4ee;
+      --muted: #9a95a6;
+      --accent: #c9b1ec;
+      --underline: rgba(201, 177, 236, 0.35);
+      --tag-bg: #2a2340;
+      --tag-fg: #d3c5ee;
+      --hairline: #2d2839;
     }
   }
   * { box-sizing: border-box; }
@@ -36,64 +40,85 @@
     max-width: 44rem;
     background: var(--bg);
     color: var(--text);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font: 17px/1.7 var(--serif);
     -webkit-text-size-adjust: 100%;
   }
+  ::selection { background: var(--tag-bg); color: var(--tag-fg); }
   header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.5rem;
-    margin-bottom: 2.25rem;
+    gap: 1.75rem;
+    margin-bottom: 2.5rem;
   }
   h1 {
-    margin: 0 0 0.6rem;
-    font-size: 1.75rem;
-    font-weight: 650;
-    letter-spacing: -0.02em;
-    line-height: 1.25;
+    margin: 0 0 0.65rem;
+    font-size: 2.05rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    color: var(--accent);
   }
-  .links { color: var(--muted); font-size: 0.95rem; }
+  .links {
+    font-family: var(--sans);
+    font-size: 0.88rem;
+    letter-spacing: 0.01em;
+    color: var(--muted);
+  }
+  .links a { text-decoration: none; white-space: nowrap; }
+  .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .links .sep { margin: 0 0.5rem; user-select: none; }
   header img {
     flex: none;
-    width: 110px;
-    height: 110px;
+    width: 112px;
+    height: 112px;
     border-radius: 50%;
     object-fit: cover;
+    border: 1px solid var(--hairline);
+    padding: 4px;
+    background: var(--bg);
   }
   h2 {
-    margin: 2.75rem 0 0.9rem;
-    font-size: 1.3rem;
-    font-weight: 650;
-    letter-spacing: -0.01em;
+    margin: 2.9rem 0 1rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--accent);
   }
-  h3 { margin: 1.75rem 0 0.6rem; font-size: 1.05rem; font-weight: 650; }
+  h3 { margin: 1.75rem 0 0.6rem; font-size: 1.1rem; font-weight: 700; color: var(--accent); }
   p { margin: 0 0 1rem; }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: var(--underline);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  a:hover { text-decoration-color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
   img { max-width: 100%; }
-  ul { margin: 0 0 1rem; padding-left: 1.2rem; }
-  li { margin-bottom: 0.5rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.55rem; }
   ul.pubs { list-style: none; padding-left: 0; }
-  ul.pubs li { margin-bottom: 1.15rem; }
+  ul.pubs li { margin-bottom: 1.25rem; }
   ul.pubs em {
     font-style: normal;
-    font-size: 0.78rem;
-    font-weight: 550;
-    padding: 0.1em 0.55em;
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.2em 0.65em;
     border-radius: 999px;
     background: var(--tag-bg);
     color: var(--tag-fg);
-    margin-right: 0.35rem;
+    margin-right: 0.4rem;
   }
   footer {
     margin-top: 3.5rem;
     padding-top: 1.25rem;
     border-top: 1px solid var(--hairline);
+    font-family: var(--sans);
     color: var(--muted);
-    font-size: 0.85rem;
+    font-size: 0.8rem;
   }
   @media (max-width: 560px) {
     body { padding-top: 1.5rem; }
@@ -101,11 +126,12 @@
   }
   @media print {
     :root {
-      --bg: #ffffff; --text: #000000; --muted: #444444; --link: #000000;
+      --bg: #ffffff; --text: #000000; --muted: #444444; --accent: #000000;
+      --underline: #999999;
       --tag-bg: #eeeeee; --tag-fg: #333333; --hairline: #cccccc;
     }
     body { padding: 0; max-width: none; }
-    a { color: inherit; text-decoration: underline; }
+    a { color: inherit; }
   }
 </style>
 </head>
