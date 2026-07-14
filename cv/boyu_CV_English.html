@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Boyu Tian — CV</title>
+<style>
+  :root {
+    --text: #1c1e24;
+    --muted: #6b7280;
+    --accent: #2a4c89;
+    --tag-bg: #eaeff7;
+    --tag-fg: #223e6e;
+    --hairline: #d8dfe9;
+    --serif: Charter, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  @page { size: A4; margin: 13mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font: 9.75pt/1.45 var(--serif);
+    color: var(--text);
+  }
+  a { color: inherit; text-decoration: none; }
+  strong { font-weight: 700; }
+
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+  h1 { font-size: 19pt; font-weight: 700; letter-spacing: -0.01em; color: var(--accent); }
+  .contact { font-family: var(--sans); font-size: 7.6pt; color: var(--muted); text-align: right; line-height: 1.7; }
+  .contact a { color: var(--muted); }
+  .contact .sep { margin: 0 0.35em; }
+
+  h2 {
+    font-family: var(--sans);
+    font-size: 9.5pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-bottom: 1px solid var(--hairline);
+    padding-bottom: 2.5pt;
+    margin: 11pt 0 6.5pt;
+    break-after: avoid;
+  }
+
+  .entry { break-inside: avoid; margin-bottom: 7pt; }
+  .entry:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .row .when { font-family: var(--sans); font-size: 8pt; color: var(--muted); white-space: nowrap; }
+  .role { color: var(--muted); font-style: italic; }
+  ul { padding-left: 13pt; margin-top: 1.5pt; }
+  li { margin-bottom: 1pt; }
+
+  .pub { break-inside: avoid; margin-bottom: 5pt; }
+  .pub .venue {
+    font-family: var(--sans);
+    font-size: 6.8pt;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    padding: 0.15em 0.65em;
+    border-radius: 999px;
+    background: var(--tag-bg);
+    color: var(--tag-fg);
+    margin-right: 0.35rem;
+    white-space: nowrap;
+  }
+  .pub .authors { color: var(--muted); font-size: 9.25pt; }
+
+  .oss { break-inside: avoid; margin-bottom: 5pt; }
+  .oss .repo { font-family: var(--sans); font-size: 7.6pt; color: var(--muted); }
+  .oss .repo a { white-space: nowrap; }
+
+  table.skills { border-collapse: collapse; break-inside: avoid; }
+  table.skills td { padding: 0 0 2.5pt; vertical-align: baseline; }
+  table.skills td:first-child { font-weight: 700; padding-right: 16pt; white-space: nowrap; }
+
+  .honor { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 1.5pt; }
+  .honor .when { font-family: var(--sans); font-size: 8pt; color: var(--muted); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Boyu Tian&ensp;<span lang="zh">田博宇</span></h1>
+  <div class="contact">
+    <a href="mailto:by.tian@outlook.com">by.tian@outlook.com</a><span class="sep">·</span>+86-15389218086 (Tel/WeChat)<br>
+    <a href="https://criust.github.io">criust.github.io</a><span class="sep">·</span><a href="https://github.com/CriusT">github.com/CriusT</a><span class="sep">·</span><a href="https://scholar.google.com/citations?user=nI8cqYYAAAAJ">Google Scholar</a>
+  </div>
+</header>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><span><strong>Tsinghua University</strong> — Institute for Interdisciplinary Information Sciences (IIIS)</span><span class="when">Sep 2020 – Jun 2025</span></div>
+  <div class="role">Ph.D. in Computer Science, advised by Prof. Mingyu Gao</div>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>Shanghai Jiao Tong University</strong> — ACM Honors Class, Zhiyuan College</span><span class="when">Sep 2016 – Jun 2020</span></div>
+  <div class="role">B.Eng. in Computer Science, advised by Prof. Chao Li</div>
+</div>
+
+<h2>Research Interests</h2>
+<div class="entry">
+  <strong>LLM Infrastructure:</strong> efficient, scalable, and reliable infrastructure for the full lifecycle of AI agents — reinforcement-learning post-training, agentic finetuning, and high-throughput inference and serving.
+</div>
+<div class="entry">
+  <strong>Memory Architecture and Systems:</strong> software-hardware co-design for efficient memory systems — near-data processing, memory pooling, and memory disaggregation.
+</div>
+
+<h2>Work Experience</h2>
+<div class="entry">
+  <div class="row"><span><strong>Shanghai Qiji Zhifeng Co., Ltd.</strong> — LLM Infrastructure &amp; Forward-Deployed Researcher</span><span class="when">Jul 2025 – Present</span></div>
+  <ul>
+    <li>Building efficient, scalable, and reliable infrastructure for the full lifecycle of AI agents, especially post-training.</li>
+    <li>First author of <strong>NexRL</strong> (large-scale RL post-training framework) and core contributor to <strong>Weaver</strong> (agentic finetuning API); contributed to the training infrastructure behind the <strong>Nex-N1</strong> and <strong>Nex-N2</strong> agentic models.</li>
+    <li>As a forward-deployed researcher, lead a team serving enterprise customers: designing full-lifecycle solutions for deploying agents in their business scenarios and adapting them to the customers' compute infrastructure, covering product, harness, data, and model training.</li>
+  </ul>
+</div>
+
+<h2>Open-Source Projects</h2>
+<div class="oss">
+  <strong>NexRL</strong> — an ultra-loosely-coupled LLM post-training framework for reinforcement learning at scale.
+  <span class="repo"><a href="https://github.com/nex-agi/NexRL">github.com/nex-agi/NexRL</a></span>
+</div>
+<div class="oss">
+  <strong>Weaver</strong> — an agentic finetuning API: fine-tune LLMs with integrated agent-framework and RL support, without managing the distributed training infrastructure.
+  <span class="repo"><a href="https://github.com/nex-agi/weaver">github.com/nex-agi/weaver</a> · <a href="https://weaver.nex-agi.cn/">weaver.nex-agi.cn</a></span>
+</div>
+<div class="oss">
+  <strong>Nex-N1</strong> — agentic models trained via a unified ecosystem for large-scale environment construction.
+  <span class="repo"><a href="https://huggingface.co/nex-agi/DeepSeek-V3.1-Nex-N1">huggingface.co/nex-agi/DeepSeek-V3.1-Nex-N1</a></span>
+</div>
+<div class="oss">
+  <strong>Nex-N2</strong> — an agentic model built for real-world productivity: coding, tool use, and complex task execution.
+  <span class="repo"><a href="https://huggingface.co/nex-agi/Nex-N2-Pro">huggingface.co/nex-agi/Nex-N2-Pro</a></span>
+</div>
+<div class="oss">
+  <strong>zsim-ndp</strong> — a fast and large-scale simulator for near-data-processing architectures.
+  <span class="repo"><a href="https://github.com/CriusT/zsim-ndp/">github.com/CriusT/zsim-ndp</a></span>
+</div>
+
+<h2>Publications</h2>
+<div class="pub">
+  <a href="https://arxiv.org/abs/2605.20863"><strong>PlexRL: Cluster-Level Orchestration of Serviceized LLM Execution for RLVR</strong></a><br>
+  <span class="authors">Yiqi Zhang, Fangzheng Jiao, Tian Tang, <strong>Boyu Tian</strong>, Hangyu Wang, Qiaoling Chen, Guoteng Wang, Zhen Jiang, Peng Sun, Ping Zhang, Xiaohe Hu, Ziming Liu, Menghao Zhang, Yanmin Jia, Yang You, Siyuan Feng</span><br>
+  <span class="venue">arXiv 2026</span>
+</div>
+<div class="pub">
+  <a href="https://arxiv.org/abs/2601.22705"><strong>CONCUR: High-Throughput Agentic Batch Inference of LLM via Congestion-Based Concurrency Control</strong></a><br>
+  <span class="authors">Qiaoling Chen, Zhisheng Ye, Tian Tang, Peng Sun, <strong>Boyu Tian</strong>, Guoteng Wang, Shenggui Li, Yonggang Wen, Zhenhua Han, Tianwei Zhang</span><br>
+  <span class="venue">arXiv 2026</span>
+</div>
+<div class="pub">
+  <a href="https://arxiv.org/abs/2502.02770"><strong>Twilight: Adaptive Attention Sparsity with Hierarchical Top-p Pruning</strong></a><br>
+  <span class="authors">Chaofan Lin, Jiaming Tang, Shuo Yang, Hanshuo Wang, Tian Tang, <strong>Boyu Tian</strong>, Ion Stoica, Song Han, Mingyu Gao</span><br>
+  <span class="venue">NeurIPS 2025 · Spotlight · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://arxiv.org/abs/2512.04987"><strong>Nex-N1: Agentic Models Trained via a Unified Ecosystem for Large-Scale Environment Construction</strong></a><br>
+  <span class="authors">Nex-AGI Team (including <strong>Boyu Tian</strong>)</span><br>
+  <span class="venue">arXiv 2025</span>
+</div>
+<div class="pub">
+  <a href="https://arxiv.org/abs/2509.17863"><strong>Expert-as-a-Service: Towards Efficient, Scalable, and Robust Large-scale MoE Serving</strong></a><br>
+  <span class="authors">Ziming Liu, <strong>Boyu Tian</strong>, Guoteng Wang, Zhen Jiang, Peng Sun, Zhenhua Han, Tian Tang, Xiaohe Hu, Yanmin Jia, Yan Zhang, He Liu, Mingjun Zhang, Yiqi Zhang, Qiaoling Chen, Shenggan Cheng, Mingyu Gao, Yang You, Siyuan Feng</span><br>
+  <span class="venue">arXiv 2025</span>
+</div>
+<div class="pub">
+  <a href="https://doi.org/10.1109/TPDS.2025.3598190"><strong>MemTunnel: A CXL-Based Rack-Scale Host Memory Pooling Architecture for Cloud Service</strong></a><br>
+  <span class="authors">Tianchan Guan, Yijin Guan, Zhaoyang Du, Jiacheng Ma, <strong>Boyu Tian</strong>, Zhao Wang, Teng Ma, Zheng Liu, Yang Kong, Yuan Xie, Mingyu Gao, Guangyu Sun, Hongzhong Zheng, Dimin Niu</span><br>
+  <span class="venue">TPDS 2025 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/ansmet.isca25.pdf"><strong>ANSMET: Approximate Nearest Neighbor Search with Near-Memory Processing and Hybrid Early Termination</strong></a><br>
+  <span class="authors">Yiwei Li, Yuxin Jin, <strong>Boyu Tian</strong>, Huanchen Zhang, Mingyu Gao</span><br>
+  <span class="venue">ISCA 2025 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/ndpext.micro24.pdf"><strong>Stream-Based Data Placement for Near-Data Processing with Extended Memory</strong></a><br>
+  <span class="authors">Yiwei Li, <strong>Boyu Tian</strong>, Yi Ren, Mingyu Gao</span><br>
+  <span class="venue">MICRO 2024 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/trimma.pact24.pdf"><strong>Trimma: Trimming Metadata Storage and Latency for Hybrid Memory Systems</strong></a><br>
+  <span class="authors">Yiwei Li, <strong>Boyu Tian</strong>, Mingyu Gao</span><br>
+  <span class="venue">PACT 2024 · CCF-B</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/ndpbridge.isca24.pdf"><strong>NDPBridge: Enabling Cross-Bank Coordination in Near-DRAM-Bank Processing Architectures</strong></a><br>
+  <span class="authors"><strong>Boyu Tian</strong>, Yiwei Li, Li Jiang, Shuangyu Cai, Mingyu Gao</span><br>
+  <span class="venue">ISCA 2024 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/pimpam.sigmod24.pdf"><strong>PimPam: Efficient Graph Pattern Matching on Real Processing-in-Memory Hardware</strong></a><br>
+  <span class="authors">Shuangyu Cai, <strong>Boyu Tian</strong>, Huanchen Zhang, Mingyu Gao</span><br>
+  <span class="venue">SIGMOD 2024 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/abndp.asplos23.pdf"><strong>ABNDP: Co-optimizing Data Access and Load Balance in Near-Data Processing</strong></a><br>
+  <span class="authors"><strong>Boyu Tian</strong>, Qihang Chen, Mingyu Gao</span><br>
+  <span class="venue">ASPLOS 2023 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/fingers.asplos22.pdf"><strong>FINGERS: Exploiting Fine-Grained Parallelism in Graph Mining Accelerators</strong></a><br>
+  <span class="authors">Qihang Chen, <strong>Boyu Tian</strong>, Mingyu Gao</span><br>
+  <span class="venue">ASPLOS 2022 · CCF-A</span>
+</div>
+<div class="pub">
+  <a href="https://dl.acm.org/doi/pdf/10.1145/3447548.3467353"><strong>DHS: Adaptive Memory Layout Organization of Sketch Slots for Fast and Accurate Data Stream Processing</strong></a><br>
+  <span class="authors">Bohan Zhao, Xiang Li, <strong>Boyu Tian</strong>, Zhiyu Mei, Wenfei Wu</span><br>
+  <span class="venue">KDD 2021 · CCF-A</span>
+</div>
+
+<h2>Research Experience</h2>
+<div class="entry">
+  <div class="row"><span><strong>IDEAL Lab, IIIS, Tsinghua University</strong> — Beijing, China</span><span class="when">Sep 2020 – Jun 2025</span></div>
+  <div class="role">Ph.D. researcher, advised by Prof. Mingyu Gao</div>
+  <ul>
+    <li>Built system support and data-communication optimizations for near-data-processing (NDP) systems across hardware technologies, including 3D-stacked-memory NDP (ASPLOS'23) and DRAM-bank NDP (ISCA'24).</li>
+    <li>Alleviated the memory bottleneck of LLM inference with NDP hardware and data offloading.</li>
+    <li>Architected a high-performance rack-scale CXL-based memory pool that is scalable and applicable to heterogeneous devices and applications (TPDS'25).</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>SAIL Lab, Shanghai Jiao Tong University</strong> — Shanghai, China</span><span class="when">Jul 2018 – Jun 2020</span></div>
+  <div class="role">Research intern, advised by Prof. Chao Li</div>
+  <ul>
+    <li>Developed a system that controls the approximation level of graph algorithms according to user-defined QoS requirements.</li>
+    <li>Proposed a graph abstraction for cloud resources and inter-dependent microservices, with a deployment scheme based on sub-graph matching and runtime resource adjustment.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>CEI Lab, Duke University</strong> — North Carolina, U.S.</span><span class="when">Jul 2019 – Sep 2019</span></div>
+  <div class="role">Research intern, advised by Prof. Yiran Chen</div>
+  <ul>
+    <li>Explored accelerating graph processing with the ReRAM-based processing-in-memory paradigm.</li>
+  </ul>
+</div>
+
+<h2>Internships</h2>
+<div class="entry">
+  <div class="row"><span><strong>Shanghai Qiji Zhifeng Co., Ltd.</strong> — Shanghai, China</span><span class="when">Sep 2024 – Jun 2025</span></div>
+  <div class="role">Research intern</div>
+  <ul>
+    <li>Built an asynchronous RL training framework on top of VeRL.</li>
+    <li>Developed LLM inference for MoE models.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>Zhipu AI</strong> — AI Academy, Beijing, China</span><span class="when">Mar 2024 – Aug 2024</span></div>
+  <div class="role">Research intern, mentored by Dr. Guanyu Feng</div>
+  <ul>
+    <li>Worked on large language model inference acceleration frameworks and new-hardware exploration for LLM inference.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>Alibaba DAMO Academy</strong> — Computing Technology Lab, Beijing, China</span><span class="when">Jun 2023 – Jan 2024</span></div>
+  <div class="role">Research intern, mentored by Dr. Dimin Niu</div>
+  <ul>
+    <li>Designed and developed the first commercializable CXL-based data-center memory pool on real hardware.</li>
+    <li>Led a research project on a rack-level CXL memory pool that is scalable and supports heterogeneous computing devices.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>Huawei HiSilicon</strong> — Turing Department, Shanghai, China</span><span class="when">Oct 2019 – Dec 2019</span></div>
+  <div class="role">Research intern, supervised by Dr. Heng Liao and Dr. Lin Li</div>
+  <ul>
+    <li>Developed 3D view-synthesis algorithms from sparse input images, adapting rendering-path generation for light-field rendering.</li>
+  </ul>
+</div>
+
+<h2>Honors and Awards</h2>
+<div class="honor"><span>Comprehensive Excellence Scholarship, Tsinghua University</span><span class="when">2021 – 2024</span></div>
+<div class="honor"><span>ASPLOS 2023 Student Travel Award</span><span class="when">2023</span></div>
+<div class="honor"><span>Tang Lixin Scholarship</span><span class="when">2018 – 2020</span></div>
+<div class="honor"><span>Zhiyuan Outstanding Leadership Scholarship, Shanghai Jiao Tong University</span><span class="when">2017</span></div>
+<div class="honor"><span>Zhiyuan Honorary Scholarship, Shanghai Jiao Tong University</span><span class="when">2016 – 2019</span></div>
+
+<h2>Teaching</h2>
+<div class="entry">
+  <div class="row"><span><strong>Computer Architecture</strong> — Teaching assistant, Tsinghua University</span><span class="when">Spring 2021, Spring 2022</span></div>
+  <ul>
+    <li>Designed and developed the course project, a RISC-V computer architecture simulator, for the course taught by Prof. Mingyu Gao for Yao Class and AI Class undergraduates.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><strong>C++ Programming</strong> — Teaching assistant, Shanghai Jiao Tong University</span><span class="when">Fall 2017</span></div>
+  <ul>
+    <li>Designed exam questions and algorithmic programming exercises for the ACM Class.</li>
+  </ul>
+</div>
+
+<h2>Technical Skills</h2>
+<table class="skills">
+  <tr><td>Programming Languages</td><td>C, C++, Python, Verilog, Rust, Go</td></tr>
+  <tr><td>LLM Frameworks</td><td>vLLM, SGLang, Text Generation Inference</td></tr>
+  <tr><td>Hardware Simulation / Analysis</td><td>ZSim, Intel Pin, CACTI, Ripes</td></tr>
+</table>
+
+</body>
+</html>

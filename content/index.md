@@ -59,7 +59,7 @@ My research interests span diverse areas within computer systems. I am currently
   **Boyu Tian**, Yiwei Li, Li Jiang, Shuangyu Cai, Mingyu Gao  
   *ISCA 2024* [PDF](https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/ndpbridge.isca24.pdf)
 - **PimPam: Efficient Graph Pattern Matching on Real Processing-in-Memory Hardware**  
-  Shuangyu Cai, **Boyu Tian**, Mingyu Gao  
+  Shuangyu Cai, **Boyu Tian**, Huanchen Zhang, Mingyu Gao  
   *SIGMOD 2024* [PDF](https://people.iiis.tsinghua.edu.cn/~gaomy/pubs/pimpam.sigmod24.pdf)
 - **ABNDP: Co-optimizing Data Access and Load Balance in Near-Data Processing**  
   **Boyu Tian**, Qihang Chen, Mingyu Gao  

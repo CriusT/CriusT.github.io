@@ -49,6 +49,7 @@ markdown body:
 | `content/index.md` | the only file to edit day-to-day |
 | `build.py` | generates `index.html` (Python 3 stdlib only) |
 | `index.html` | generated output — don't edit by hand |
+| `cv/` | CV sources (HTML + print CSS); `sh cv/build.sh [YYMM]` renders PDFs into `files/` via headless Chrome |
 | `files/` | CV PDFs (old versions kept so shared links don't break) |
 | `images/boyu.jpeg` | profile photo |
 | `404.html` | static not-found page |
