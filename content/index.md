@@ -33,7 +33,7 @@ My research interests span diverse areas within computer systems. I am currently
   *arXiv 2026* [Paper](https://arxiv.org/abs/2605.20863)
 - **CONCUR: High-Throughput Agentic Batch Inference of LLM via Congestion-Based Concurrency Control**  
   Qiaoling Chen, Zhisheng Ye, Tian Tang, Peng Sun, **Boyu Tian**, Guoteng Wang, Shenggui Li, Yonggang Wen, Zhenhua Han, Tianwei Zhang  
-  *arXiv 2026* [Paper](https://arxiv.org/abs/2601.22705)
+  *ICML 2026* [Paper](https://arxiv.org/abs/2601.22705)
 - **Twilight: Adaptive Attention Sparsity with Hierarchical Top-p Pruning**  
   Chaofan Lin, Jiaming Tang, Shuo Yang, Hanshuo Wang, Tian Tang, **Boyu Tian**, Ion Stoica, Song Han, Mingyu Gao  
   *NeurIPS 2025 (Spotlight)* [Paper](https://arxiv.org/abs/2502.02770)
@@ -42,7 +42,7 @@ My research interests span diverse areas within computer systems. I am currently
   *arXiv 2025* [Paper](https://arxiv.org/abs/2512.04987)
 - **Expert-as-a-Service: Towards Efficient, Scalable, and Robust Large-scale MoE Serving**  
   Ziming Liu, **Boyu Tian**, Guoteng Wang, Zhen Jiang, Peng Sun, Zhenhua Han, Tian Tang, Xiaohe Hu, Yanmin Jia, Yan Zhang, He Liu, Mingjun Zhang, Yiqi Zhang, Qiaoling Chen, Shenggan Cheng, Mingyu Gao, Yang You, Siyuan Feng  
-  *arXiv 2025* [Paper](https://arxiv.org/abs/2509.17863)
+  *SC 2026* [Paper](https://arxiv.org/abs/2509.17863)
 - **MemTunnel: A CXL-Based Rack-Scale Host Memory Pooling Architecture for Cloud Service**  
   Tianchan Guan, Yijin Guan, Zhaoyang Du, Jiacheng Ma, **Boyu Tian**, Zhao Wang, Teng Ma, Zheng Liu, Yang Kong, Yuan Xie, Mingyu Gao, Guangyu Sun, Hongzhong Zheng, Dimin Niu  
   *TPDS 2025* [Paper](https://doi.org/10.1109/TPDS.2025.3598190)
