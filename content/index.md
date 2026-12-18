@@ -7,11 +7,9 @@ email: by.tian@outlook.com
 link: Google Scholar | https://scholar.google.com/citations?user=nI8cqYYAAAAJ
 link: GitHub | https://github.com/CriusT/
 link: ORCID | https://orcid.org/0000-0001-9482-1026
-link: CV (English) | files/boyu_CV_English_2408.pdf
-link: CV (中文) | files/boyu_CV_Chinese_2408.pdf
 ---
 
-I am a computer systems researcher. I am currently working at a stealth startup developing innovative LLM infrastructure. I received my Ph.D. from the [Institute for Interdisciplinary Information Science (IIIS)](https://iiis.tsinghua.edu.cn/en/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/), where I was advised by [Prof. Mingyu Gao](https://people.iiis.tsinghua.edu.cn/~gaomy/). Prior to joining Tsinghua, I earned my bachelor's degree from the [ACM Honors Class](https://acm.sjtu.edu.cn/home) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/).
+I am a computer systems researcher developing innovative LLM infrastructure. I received my Ph.D. from the [Institute for Interdisciplinary Information Science (IIIS)](https://iiis.tsinghua.edu.cn/en/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/), where I was advised by [Prof. Mingyu Gao](https://people.iiis.tsinghua.edu.cn/~gaomy/). Prior to joining Tsinghua, I earned my bachelor's degree from the [ACM Honors Class](https://acm.sjtu.edu.cn/home) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/).
 
 My research interests span diverse areas within computer systems. I am currently focusing on efficient, scalable and reliable infrastructure for the full lifecycle of AI agents. My Ph.D. research specialized in memory-centric architecture design, exploring innovative approaches such as near-data processing, memory pooling, and memory disaggregation to optimize system performance and energy efficiency.
 
@@ -73,6 +71,10 @@ My research interests span diverse areas within computer systems. I am currently
 
 ## Experiences
 
+- **ByteDance Seed** · *Dec 2026 – Present*  
+  Research Scientist.
+- **Shanghai Qiji Zhifeng Co., Ltd.** · *Aug 2024 – Oct 2026*  
+  Research Scientist.
 - **Zhipu AI** · *Mar 2024 – Aug 2024*  
   Research intern in AI Academy. Mentor: Dr. Guanyu Feng.
 - **Alibaba DAMO Academy** · *Jun 2023 – Jan 2024*  
