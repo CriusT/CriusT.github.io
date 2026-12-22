@@ -24,6 +24,21 @@ My research interests span diverse areas within computer systems. I am currently
 - **Nex-N2** — an agentic model built for real-world productivity: coding, tool use, and complex task execution.  
   [Model](https://huggingface.co/nex-agi/Nex-N2-Pro)
 
+## Experiences
+
+- **ByteDance Seed** · *Dec 2026 – Present*  
+  Research Scientist.
+- **Shanghai Qiji Zhifeng Co., Ltd.** · *Aug 2024 – Oct 2026*  
+  Research Scientist.
+- **Zhipu AI** · *Mar 2024 – Aug 2024*  
+  Research intern in AI Academy. Mentor: Dr. Guanyu Feng.
+- **Alibaba DAMO Academy** · *Jun 2023 – Jan 2024*  
+  Research intern in Computing Technology Lab. Mentor: Dr. Dimin Niu.
+- **Huawei Hisilicon** · *Oct 2019 – Dec 2019*  
+  Research intern in Turing Department. Mentors: Dr. Lin Li and Dr. Heng Liao.
+- **Duke University** · *Jul 2019 – Sep 2019*  
+  Research intern, working with [Prof. Yiran Chen](https://ece.duke.edu/faculty/yiran-chen).
+
 ## Publications
 
 - **PlexRL: Cluster-Level Orchestration of Serviceized LLM Execution for RLVR**  
@@ -68,21 +83,6 @@ My research interests span diverse areas within computer systems. I am currently
 - **DHS: Adaptive Memory Layout Organization of Sketch Slots for Fast and Accurate Data Stream Processing**  
   Bohan Zhao, Xiang Li, **Boyu Tian**, Zhiyu Mei, Wenfei Wu  
   *KDD 2021* [PDF](https://dl.acm.org/doi/pdf/10.1145/3447548.3467353)
-
-## Experiences
-
-- **ByteDance Seed** · *Dec 2026 – Present*  
-  Research Scientist.
-- **Shanghai Qiji Zhifeng Co., Ltd.** · *Aug 2024 – Oct 2026*  
-  Research Scientist.
-- **Zhipu AI** · *Mar 2024 – Aug 2024*  
-  Research intern in AI Academy. Mentor: Dr. Guanyu Feng.
-- **Alibaba DAMO Academy** · *Jun 2023 – Jan 2024*  
-  Research intern in Computing Technology Lab. Mentor: Dr. Dimin Niu.
-- **Huawei Hisilicon** · *Oct 2019 – Dec 2019*  
-  Research intern in Turing Department. Mentors: Dr. Lin Li and Dr. Heng Liao.
-- **Duke University** · *Jul 2019 – Sep 2019*  
-  Research intern, working with [Prof. Yiran Chen](https://ece.duke.edu/faculty/yiran-chen).
 
 ## Education
 
